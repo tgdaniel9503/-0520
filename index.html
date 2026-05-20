@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="개인 포트폴리오 — 프론트엔드 개발자" />
+  <title>Portfolio | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="홈으로 이동">
+        <span class="logo__text">Do it now!</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="주요 메뉴">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link nav__link--active">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__bg" role="img" aria-label="히어로 배경 이미지"></div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow reveal">Export Marketing · ESG · ISO</p>
+        <h1 class="hero__title reveal">
+          수출마케팅, ESG, ISO 컨설팅!<br />
+          고객의 <em>지속성장</em>에 함께합니다.
+        </h1>
+        <p class="hero__desc reveal">
+          국제무역·인증·공급망 평가 역량으로<br class="hide-mobile" />
+          기업의 글로벌 경쟁력과 지속가능 경영을 지원합니다.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
+          <a href="#contact" class="btn btn--ghost">연락하기</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="아래로 스크롤">
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">About</span>
+          <h2 class="section__title">안녕하세요,<br />저는 <span class="text-accent">장병송</span>입니다.</h2>
+        </div>
+        <div class="about__grid reveal">
+          <p class="about__text">
+            KOTRA 근무한 수출마케팅 국제무역사, GBC 컨설컨투, ISO(품질, 환경, 안전보건) 인증심사원,
+            ESG 공급망평가사 자격 보유!
+          </p>
+          <ul class="about__skills">
+            <li>수출마케팅</li>
+            <li>ESG</li>
+            <li>ISO 인증</li>
+            <li>공급망 평가</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Projects</span>
+          <h2 class="section__title">선별한 작업물</h2>
+          <p class="section__desc">최근에 진행한 프로젝트 3가지입니다.</p>
+        </div>
+
+        <div class="projects__grid">
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
+                alt="수출마케팅·전략 컨설팅 미리보기"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag">Web App</span>
+              <h3 class="project-card__title">Analytics Dashboard</h3>
+              <p class="project-card__desc">
+                실시간 데이터 시각화와 필터링이 가능한 관리자 대시보드. 차트 컴포넌트와 다크 모드를 지원합니다.
+              </p>
+              <div class="project-card__footer">
+                <ul class="project-card__stack">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JS</li>
+                </ul>
+                <a href="#" class="project-card__link" aria-label="Analytics Dashboard 상세 보기">
+                  <span>View</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80"
+                alt="비즈니스 미팅·마케팅 컨설팅 미리보기"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag">E-commerce</span>
+              <h3 class="project-card__title">Shop UI Kit</h3>
+              <p class="project-card__desc">
+                모바일 퍼스트 쇼핑몰 UI. 장바구니, 상품 목록, 결제 플로우를 컴포넌트 단위로 구성했습니다.
+              </p>
+              <div class="project-card__footer">
+                <ul class="project-card__stack">
+                  <li>CSS Grid</li>
+                  <li>Flexbox</li>
+                </ul>
+                <a href="#" class="project-card__link" aria-label="Shop UI Kit 상세 보기">
+                  <span>View</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1473341303094-813a7a0bd118?w=800&q=80"
+                alt="ESG·지속가능 경영 컨설팅 미리보기"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag">Landing</span>
+              <h3 class="project-card__title">Brand Landing Page</h3>
+              <p class="project-card__desc">
+                스크롤 기반 스토리텔링과 마이크로 인터랙션이 있는 브랜드 소개 페이지. 성능과 SEO를 최적화했습니다.
+              </p>
+              <div class="project-card__footer">
+                <ul class="project-card__stack">
+                  <li>Vanilla JS</li>
+                  <li>A11y</li>
+                </ul>
+                <a href="#" class="project-card__link" aria-label="Brand Landing Page 상세 보기">
+                  <span>View</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__layout">
+          <div class="contact__info reveal">
+            <span class="section__label">Contact</span>
+            <h2 class="section__title">함께 일해요</h2>
+            <p class="contact__desc">
+              프로젝트 제안, 협업, 또는 간단한 인사 — 언제든 메시지를 남겨 주세요.
+            </p>
+            <a href="mailto:hello@example.com" class="contact__email">hello@example.com</a>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">이름</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="홍길동"
+                required
+                autocomplete="name"
+              />
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">이메일</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="you@email.com"
+                required
+                autocomplete="email"
+              />
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">메시지</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input form-input--textarea"
+                rows="5"
+                placeholder="프로젝트에 대해 알려주세요..."
+                required
+              ></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              <span class="btn__text">메시지 보내기</span>
+              <span class="btn__loading" aria-hidden="true">전송 중...</span>
+            </button>
+
+            <p class="form-success" id="formSuccess" role="status" hidden>
+              메시지가 전송되었습니다. 곧 연락드리겠습니다!
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; <span id="year"></span> Portfolio. All rights reserved.</p>
+      <ul class="footer__social">
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
