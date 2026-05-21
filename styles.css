@@ -260,12 +260,17 @@ textarea {
   position: absolute;
   inset: 0;
   z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+}
+
+.hero__image {
   width: 100%;
   height: 100%;
-  background-image: url("https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1920&q=85");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  object-fit: contain;
+  object-position: center;
 }
 
 .hero__overlay {
@@ -599,26 +604,37 @@ textarea {
 }
 
 /* ===== Contact ===== */
-.contact__layout {
-  display: grid;
-  gap: 3rem;
+.contact .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-@media (min-width: 768px) {
-  .contact__layout {
-    grid-template-columns: 1fr 1.1fr;
-    gap: 4rem;
-    align-items: start;
-  }
+.contact__layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  width: 100%;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.contact__header {
+  margin-bottom: 0;
+  width: 100%;
+  text-align: center;
 }
 
 .contact__desc {
   color: var(--color-text-muted);
   margin-bottom: 1.5rem;
-  max-width: 22rem;
+  max-width: 32rem;
+  margin-inline: auto;
 }
 
 .contact__email {
+  display: inline-block;
   font-size: 1.1rem;
   font-weight: 500;
   color: var(--color-accent);
@@ -631,6 +647,7 @@ textarea {
 }
 
 .contact-form {
+  width: 100%;
   background: var(--color-surface-elevated);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);

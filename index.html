@@ -27,8 +27,8 @@
         <ul class="nav__list">
           <li><a href="#hero" class="nav__link nav__link--active">Home</a></li>
           <li><a href="#about" class="nav__link">About</a></li>
-          <li><a href="#projects" class="nav__link">Projects</a></li>
-          <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+          <li><a href="#projects" class="nav__link">프로젝트</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">연락하기</a></li>
         </ul>
       </nav>
     </div>
@@ -37,7 +37,16 @@
 
   <main>
     <section class="hero" id="hero">
-      <div class="hero__bg" role="img" aria-label="히어로 배경 이미지"></div>
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=1920&q=85"
+          alt="정장을 입은 비즈니스 컨설턴트"
+          class="hero__image"
+          width="1920"
+          height="1280"
+          fetchpriority="high"
+        />
+      </div>
       <div class="hero__overlay"></div>
       <div class="container hero__content">
         <p class="hero__eyebrow reveal">Export Marketing · ESG · ISO</p>
@@ -83,7 +92,7 @@
     <section class="projects section" id="projects">
       <div class="container">
         <div class="section__header reveal">
-          <span class="section__label">Projects</span>
+          <span class="section__label">프로젝트</span>
           <h2 class="section__title">선별한 작업물</h2>
           <p class="section__desc">최근에 진행한 프로젝트 3가지입니다.</p>
         </div>
@@ -93,7 +102,7 @@
             <div class="project-card__media">
               <img
                 src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80"
-                alt="수출마케팅·전략 컨설팅 미리보기"
+                alt="수출마케팅·전략 컨설팅"
                 width="800"
                 height="500"
                 loading="lazy"
@@ -125,7 +134,7 @@
             <div class="project-card__media">
               <img
                 src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80"
-                alt="비즈니스 미팅·마케팅 컨설팅 미리보기"
+                alt="마케팅·비즈니스 컨설팅 미팅"
                 width="800"
                 height="500"
                 loading="lazy"
@@ -155,8 +164,8 @@
           <article class="project-card reveal">
             <div class="project-card__media">
               <img
-                src="https://images.unsplash.com/photo-1473341303094-813a7a0bd118?w=800&q=80"
-                alt="ESG·지속가능 경영 컨설팅 미리보기"
+                src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&q=80"
+                alt="ISO·ESG 경영 컨설팅 미팅"
                 width="800"
                 height="500"
                 loading="lazy"
@@ -189,16 +198,16 @@
     <section class="contact section" id="contact">
       <div class="container">
         <div class="contact__layout">
-          <div class="contact__info reveal">
-            <span class="section__label">Contact</span>
-            <h2 class="section__title">함께 일해요</h2>
+          <header class="contact__header reveal">
+            <span class="section__label">연락하기</span>
+            <h2 class="section__title" id="contact-heading">함께 일해요</h2>
             <p class="contact__desc">
               프로젝트 제안, 협업, 또는 간단한 인사 — 언제든 메시지를 남겨 주세요.
             </p>
             <a href="mailto:hello@example.com" class="contact__email">hello@example.com</a>
-          </div>
+          </header>
 
-          <form class="contact-form reveal" id="contactForm" novalidate>
+          <form class="contact-form reveal" id="contactForm" novalidate aria-labelledby="contact-heading">
             <div class="form-group">
               <label for="name" class="form-label">이름</label>
               <input
